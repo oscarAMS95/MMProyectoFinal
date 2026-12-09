@@ -1,6 +1,6 @@
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=oscarAMS95/MMProyectoFinal)
 
-# Proyecto Final: Análisis e interpretación de un modelo matemático de resistencia a antibióticos obtenido mediante regresión simbólica
+# Proyecto Final — Análisis e interpretación de un modelo matemático de resistencia a antibióticos obtenido mediante regresión simbólica
 
 Repositorio académico de la asignatura **Modelado Matemático**, correspondiente a la **Maestría en Ciencias de la Ingeniería** del Tecnológico Nacional de México / Instituto Tecnológico de Tijuana. El proyecto integra preprocesamiento de datos experimentales, identificación de un sistema de ecuaciones diferenciales mediante **regresión simbólica (Eureqa)**, estimación de parámetros por **mínimos cuadrados no lineales**, análisis de **equilibrios y estabilidad local**, y experimentación *in silico* en MATLAB.
 
@@ -103,9 +103,9 @@ Los datos constan de **14 mediciones** de cada variable, cada **2 h**, en el int
 
 | Datos crudos | Datos suavizados |
 |:---:|:---:|
-| <img src="img/data_raw.png" width="420"> | <img src="img/data_smooth.png" width="420"> |
+| <img src="Simulaciones%20numericas/data_raw.png" width="420"> | <img src="Simulaciones%20numericas/data_smooth.png" width="420"> |
 | **Datos normalizados** | **Datos normalizados y suavizados** |
-| <img src="img/data_norm.png" width="420"> | <img src="img/data_norm_smooth.png" width="420"> |
+| <img src="Simulaciones%20numericas/data_norm.png" width="420"> | <img src="Simulaciones%20numericas/data_norm_smooth.png" width="420"> |
 
 El modelo se identifica y ajusta con los **datos normalizados y suavizados**. Las condiciones iniciales correspondientes son:
 
@@ -355,7 +355,7 @@ El equilibrio estable $E_3$ coincide con el estado final de los datos normalizad
 Solución del modelo con los parámetros estimados (Runge–Kutta de cuarto orden, $\Delta t=10^{-2}$) frente a los datos normalizados y suavizados:
 
 <p align="center">
-<img src="img/data_normalize_smooth_fit.png" width="380">
+<img src="Simulaciones%20numericas/data_normalize_smooth_fit.png" width="380">
 </p>
 
 El modelo reproduce el crecimiento sigmoidal de las resistentes, la caída abrupta de las sensibles entre $t\approx10$ h y $t\approx16$ h, y la acumulación y estabilización de la biopelícula.
@@ -365,7 +365,7 @@ El modelo reproduce el crecimiento sigmoidal de las resistentes, la caída abrup
 Simulación a largo plazo ($t\in[0,1000]$) desde la condición inicial de los datos. La cruz roja indica los equilibrios del sistema y el círculo la condición inicial:
 
 <p align="center">
-<img src="img/Stability_Modelo.png" width="700">
+<img src="Simulaciones%20numericas/Stability_Modelo.png" width="700">
 </p>
 
 Las trayectorias convergen, con oscilaciones amortiguadas, al equilibrio estable $E_3$: las bacterias sensibles desaparecen y el sistema queda dominado por bacterias resistentes y biopelícula madura.
@@ -488,20 +488,19 @@ Todas las figuras se exportan con `exportgraphics(...,'ContentType','vector')`.
 ├── par_modelo.mat                       # Parámetros estimados
 ├── CITATION.cff                         # Metadatos para citar el repositorio
 ├── LICENSE                              # Licencia BSD 2-Clause
-├── img/                                 # Figuras en PNG para este README
 ├── Datos/                               # Datos experimentales y conjuntos preprocesados (.csv)
 │   ├── dataproyecto.csv
 │   ├── data_raw.csv
 │   ├── data_smooth.csv
 │   ├── data_norm.csv
 │   └── data_norm_smooth.csv
-└── Simulaciones numericas/              # Figuras vectoriales (PDF) generadas por MATLAB
-    ├── data_raw.pdf
-    ├── data_smooth.pdf
-    ├── data_norm.pdf
-    ├── data_norm_smooth.pdf
-    ├── data_normalize_smooth_fit.pdf    # Ajuste del modelo a los datos
-    └── Stability_Modelo.pdf             # Convergencia al equilibrio estable
+└── Simulaciones numericas/              # Figuras generadas por MATLAB (PDF vectorial y PNG para este README)
+    ├── data_raw.pdf / .png
+    ├── data_smooth.pdf / .png
+    ├── data_norm.pdf / .png
+    ├── data_norm_smooth.pdf / .png
+    ├── data_normalize_smooth_fit.pdf / .png   # Ajuste del modelo a los datos
+    └── Stability_Modelo.pdf / .png            # Convergencia al equilibrio estable
 ```
 
 [Volver al contenido](#contenido)
