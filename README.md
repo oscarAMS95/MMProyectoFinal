@@ -1,6 +1,6 @@
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=oscarAMS95/MMProyectoFinal)
 
-# Proyecto Final — Análisis e interpretación de un modelo matemático de resistencia a antibióticos obtenido mediante regresión simbólica
+# Proyecto Final: Análisis e interpretación de un modelo matemático de resistencia a antibióticos obtenido mediante regresión simbólica
 
 Repositorio académico de la asignatura **Modelado Matemático**, correspondiente a la **Maestría en Ciencias de la Ingeniería** del Tecnológico Nacional de México / Instituto Tecnológico de Tijuana. El proyecto integra preprocesamiento de datos experimentales, identificación de un sistema de ecuaciones diferenciales mediante **regresión simbólica (Eureqa)**, estimación de parámetros por **mínimos cuadrados no lineales**, análisis de **equilibrios y estabilidad local**, y experimentación *in silico* en MATLAB.
 
